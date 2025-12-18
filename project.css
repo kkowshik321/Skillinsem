@@ -1,0 +1,94 @@
+/* Reset default browser styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body styling */
+body {
+    background: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header section */
+.header {
+    max-width: 1000px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Main title */
+.header h2 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Info section */
+.info {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+/* Profile image */
+.info img {
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+    border: 3px solid #444;
+}
+
+/* Paragraph styling */
+.info p {
+    flex: 1;
+    background: #f9f9f9;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Sub headings */
+h3, h2 {
+    margin-bottom: 8px;
+    color: #444;
+}
+
+/* Contact info */
+.contactinfo {
+    background: #222;
+    color: #d40f0fe1;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Second info section */
+.info2 {
+    margin-top: 20px;
+    background: #fafafa;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Skills images */
+.imgs {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.imgs img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8
+}
